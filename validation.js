@@ -26,7 +26,7 @@ function validateForm()
         return false;
     }
 
-    if(f.em.value.indexOf("@") == -1)
+    if(f.em.value.indexOf("@#") == -1)
     {
         alert("Invalid email");
         return false;
