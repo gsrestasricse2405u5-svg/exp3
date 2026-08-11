@@ -1,0 +1,28 @@
+body
+{
+    background: #e2f2f2;
+    font-family: Arial;
+}
+
+.container
+{
+    width: 500px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border: 1px solid black;
+}
+
+h1
+{
+    text-align: center;
+    background: blue;
+    color: white;
+    padding: 10px;
+}
+
+td
+{
+    padding: 8px;
+    color: navy;
+}
